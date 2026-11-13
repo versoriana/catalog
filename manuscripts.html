@@ -304,6 +304,7 @@
 					const code   = operaCode(e);
 					const msDesc = e.closest("tei-msdesc");
 					if (code && code !== "nonVersoris" && msDesc && witnessClass(e, msDesc) === "versoris") {
+						e.classList.add("msitem-versoris");   // dot on the guide line, css/versoris.css
 						const opus = document.createElement("a");
 						opus.className = "msitem-opus";
 						opus.href = `opera.html#${encodeURIComponent(code)}`;

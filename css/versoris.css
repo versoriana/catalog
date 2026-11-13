@@ -92,6 +92,25 @@ tei-msItem {
     border-left: 2px solid var(--rule);
 }
 
+/* Versoris's own items (same rule as the opus link): a dot on the guide line, level with the
+   title, so they stand out from anonymous and other-author items in a long contents list.
+   The ring in the page colour (the detail panel sits on --paper) cuts the line around the dot. */
+tei-msItem.msitem-versoris {
+    position: relative;
+}
+
+tei-msItem.msitem-versoris::before {
+    content: "";
+    position: absolute;
+    left: -6px;            /* centre on the 2px border: -1px - half the width */
+    top: calc(2px + 0.75em - 5px);
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--brand);     /* Unibas Mint, lighter than the --person link text */
+    box-shadow: 0 0 0 3px var(--paper);
+}
+
 /* Nested msItems: the guide line does the indenting */
 tei-msItem tei-msItem {
     margin-left: 4px;
