@@ -3834,6 +3834,127 @@
                         </listBibl>
                     </additional>
                 </msDesc>
+                <!-- Engelberg, Stiftsbibliothek Engelberg, 253* issue#229 -->
+                <msDesc xml:id="Engelberg_SE_253">
+                    <msIdentifier>
+                        <settlement>Engelberg</settlement>
+                        <repository ref="#org_0100">Stiftsbibliothek Engelberg</repository>
+                        <idno>253</idno>
+                    </msIdentifier>
+                    <msContents>
+                        <summary>
+                            <ab type="explicit_attribution" cert="0">none</ab>
+                            <ab type="general_remarks">The QsP are preceded by Alfred of Sareshel’s
+                                prologue to his translation of John Damascenus’s De plantis (inc.:
+                                    <q n="NA">Tria, ut ait Empedocles, in tota rerum varietate
+                                    precipua divine munificentiae donum…</q>). </ab>
+                            <ab type="general_remarks">Most of the books of the commentaries are
+                                followed by a summary (recapitulatio), averaging one column. </ab>
+                            <ab type="general_remarks">These commentaries are followed by an
+                                incomplete copy of the Secretum secretorum, copied by another hand
+                                (ff. 221va–228vb). </ab>
+                        </summary>
+                        <msItem xml:id="Engelberg_SE_253_QsP">
+                            <locus from="2r" to="123r"/>
+                            <title ref="#QsP">QsP</title>
+                            <colophon n="book I"><locus from="21ra"/>Et hec de questione, et per
+                                consequens de primo libro Physicorum, qui finitus est die Mathei, de
+                                mane, post primum predicari, anno 1462, per me,
+                                Ni<supplied>colaum ?</supplied> de Wi de Lucerna </colophon>
+                            <colophon n="book II"><locus from="38rb"/>Et hec de questione, et per
+                                consequens de toto secundo Physicorum, finito vigilia Palmarum, hora
+                                secunda, quasi tertia </colophon>
+                            <colophon n="book V"><locus from="83r"/>Et hec de questione, et per
+                                consequens de toto quinto Physicorum ipsius Aristotelis, affinitus
+                                [sic] feria quarta ante Marie Magdalene, ante decimam in meridie,
+                                anno 63° </colophon>
+                            <colophon n="book VI"><locus from="95rb"/>Et hec de questione, et per
+                                consequens de toto sexto, finitus post diem decollationis Iohannis,
+                                hora secunda </colophon>
+                            <colophon n="book VII"><locus from="104ra"/>Et hec de questione, et per
+                                consequens de toto septimo libro Physicorum Aristotelis, qui finitus
+                                est Berne in scola, dominica proxima ante Bartholomei, anno 1463°,
+                                per me, Ni<supplied>colaum</supplied> de Wi de Lucerna </colophon>
+                            <colophon n="final"><locus from="122vb"/>Et hec de questione, et per
+                                consequens de toto octavo […], et finitus feria quinta ante
+                                Nativitatis Domini, anno Domini 1463°, noctis, hora quasi nona
+                            </colophon>
+                        </msItem>
+                        <msItem xml:id="Engelberg_SE_253_QdC">
+                            <locus from="124r" to="166r"/>
+                            <title ref="#QdC">QdC</title>
+                            <colophon n="summary of book II"><locus from="161rb"/>Finitum vigilia
+                                Petri et Pauli, hora octava, anno 1464, post meridiem. Et notandum
+                                quod hic non nec Parisius legitur nec scribitur tertius huius, eo
+                                quod solum recitativus sit opinionum fictarum, et non verarum,
+                                gravium et levium, que date obmittuntur <metamark function="signum"
+                                />
+                            </colophon>
+                            <colophon n="final"><locus from="165vb"/>Et hec de questione, et per
+                                consequens de toto libro De celo et mundo, affinitus in vigilia
+                                Mathie, de mane, anno Domini 1464 </colophon>
+                        </msItem>
+                        <msItem xml:id="Engelberg_SE_253_QdG">
+                            <locus from="167r" to="194v"/>
+                            <title ref="#QdG">QdG</title>
+                            <colophon n="book I"><locus from="183va"/>Et hic est finis huius primi,
+                                feria octava, proxima post medium iennai, vespere, hora quinta, anno
+                                Domini 1464 </colophon>
+                        </msItem>
+                        <msItem xml:id="Engelberg_SE_253_QsM">
+                            <locus from="195r" to="221v"/>
+                            <title ref="#QsMete">QsM</title>
+                            <colophon n="final"><locus from="221rb"/>Et hec de questione, et per
+                                consequens de toto libro, feria quinta, proxima post Iacobi, anno
+                                Domini 1464, mane, hora octava </colophon>
+                        </msItem>
+                        <msItem xml:id="Engelberg_SE_253_SecretumSecretorum" defective="true">
+                            <locus from="221va" to="228vb"/>
+                            <title ref="#nonVersoris">Secretum secretorum</title>
+                            <incipit>Domino suo gloriosissimo et excellentissimo et in cultu divine
+                                et christiane religionis strenuissimo, Guidoni vere de Valentia,
+                                civitatis Tripolis glorioso pontifici…</incipit>
+                            <note type="condition">Incomplete copy.</note>
+                            <note type="paleo">Copied by another hand.</note>
+                        </msItem>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <handNote scope="major" scribeRef="#NicolausDeWiDeLucerna"/>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate from="1462" to="1464">1462–1464, as is evident from the
+                                colophons: QsP, Book I, f. 21ra; QsP, Book II, f. 38rb; QsP, Book V,
+                                f. 83r; QsP, Book VI, f. 95rb; QsP, Book VII, f. 104ra; QsP, final
+                                colophon, f. 122vb; QdC, colophon of the summary of Book II, f.
+                                161rb; QdC, final colophon, f. 165vb; QdG, Book I, f. 183va; QsM,
+                                final colophon, f. 221rb. </origDate>
+                            <origPlace>Bern</origPlace>
+                            <p>The texts were all written at a school in Bern by a student who
+                                signed <q n="21ra">Ni</q><supplied>colaum ?</supplied> de Wi, from
+                                Lucerne. The place information provided in the colophon is corroborated by
+                                the watermark, <watermark>an ox head very similar to Piccard VII 375, which is attested, among other places, in Bern</watermark>.</p>
+                        </origin>
+                    </history>
+                    <additional>
+                        <adminInfo>
+                            <recordHist>
+                                <source cert="high" resp="#">
+                                    <p>Ms directly examined</p>
+                                </source>
+                            </recordHist>
+                        </adminInfo>
+                        <listBibl>
+                            <bibl>B. von Scarpatetti, Katalog der datierten Handschriften in der
+                                Schweiz in lateinischer Schrift vom Anfang des Mittelalters bis
+                                1550. Bd. II. Die Handschriften der Bibliotheken Bern – Porrentruy,
+                                Zürich 1983, 102, 231.</bibl>
+                            <bibl>Lohr, Aristotelica Helvetica, 185–186.</bibl>
+                        </listBibl>
+                    </additional>
+                </msDesc>
 
                 <!-- Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS 498 issue#210 -->
                 <msDesc xml:id="Erlangen_UniversitatsbibliothekErlangenNurnberg_MS498">
@@ -11102,6 +11223,90 @@
                         </listBibl>
                     </additional>
                 </msDesc>
+                <!-- Pesaro, Biblioteca Oliveriana, 1240* issue#220 -->
+                <msDesc xml:id="Pesaro_BOP_1240">
+                    <msIdentifier>
+                        <settlement>Pesaro</settlement>
+                        <repository ref="#org_0102">Biblioteca Oliveriana</repository>
+                        <idno>1240</idno>
+                    </msIdentifier>
+                    <msContents>
+                        <summary>
+                            <ab type="explicit_attribution" cert="1">The text is ascribed to
+                                Versoris in a rubricated title written by the hand of the copyist:
+                                    <q n="NA">Questiones magistri Iohannis Versoris super librum De
+                                    ente et essentia sancti Thome de Aquino</q>. </ab>
+                            <ab type="general_remarks">The codex also contains Aquinas’s text (ff.
+                                1r–10v), which ends with a colophon at f. 10v. Both the
+                                colophon and the copy reproduce, including in their layout, the
+                                edition printed in Padua in 1482 by Matthaeus Cerdonis (Hain 1501;
+                                GW M46132).</ab>
+                            <ab type="general_remarks">Aquinas’s text is followed by Armandus de
+                                Bellovisu’s commentary (ff. 14r–74r), which ends with a 
+                                colophon at f. 71v. Again, both the colophon and the text reproduce
+                                the edition printed in Padua in 1482 by Matthaeus Cerdonis (Hain
+                                1797; GW 2505). </ab>
+                        </summary>
+                        <msItem xml:id="Pesaro_BOP_1240_ThomasAquinas">
+                            <locus from="1r" to="10v"/>
+                            <author>Thomas Aquinas</author>
+                            <title ref="#nonVersoris">De ente et essentia</title>
+                            <colophon n="final"><locus from="10v"/>Explicit sancti Thome tractatulus
+                                De ente et essentia ab excellentissimo sacre Theologie professore
+                                Thoma Pinchet anglico ex Heremitanorum ordine ingenti diligentia
+                                emendatus et per magistrum Matheum De Alamania Padue impressus, M
+                                CCCC LXXXII</colophon>
+                        </msItem>
+                        <msItem xml:id="Pesaro_BOP_1240_Armandus">
+                            <locus from="14r" to="74r"/>
+                            <author>Armandus de Bellovisu</author>
+                            <title ref="#nonVersoris">Commentary on De ente et essentia</title>
+                            <colophon n="final"><locus from="71v"/>preclarissimi ac eruditissimi
+                                sacre theologie magistri Armandi, ordinis predicatorum, super librum
+                                De ente et essentia Anglici doctoris Thome Agnatis commentum
+                                feliciter explicit et visum ac diligentissime emendatus per
+                                venerabilem professorem, sacre theologie bacchalarium, fratrem
+                                Andream de Urbino eiusdem ordinis predicatorum et per magistrum
+                                Matheum Cerdonis de Vuindischgrecz, impressum Padue anno Domini
+                                1482, die vero secundus mensis augusti </colophon>
+                        </msItem>
+                        <msItem xml:id="Pesaro_BOP_1240_Qdente">
+                            <locus from="89r" to="113v"/>
+                            <title ref="#Qdente">Qdente</title>
+                            <colophon n="final"><locus from="113v"/>Finitum est opus per me,
+                                Franciscum, 1488 die sancti Andree in Urbini arce </colophon>
+                        </msItem>
+                        <msItem xml:id="Pesaro_BOP_1240_ToC">
+                            <locus from="114r"/>
+                            <note type="content">Table of questions</note>
+                        </msItem>
+                    </msContents>
+                    <history>
+                        <origin>
+                            <origDate from="1488" to="1488">1488</origDate>
+                            <origPlace>Urbino</origPlace>
+                            <p>The manuscript was copied in Urbino, as stated in the colophon of the
+                                Qdente (f. 113v). Given its content, the manuscript may be of
+                                Dominican origin. </p>
+                        </origin>
+                    </history>
+                    <additional>
+                        <adminInfo>
+                            <recordHist>
+                                <source cert="high" resp="#">
+                                    <p>Ms directly examined</p>
+                                </source>
+                            </recordHist>
+                        </adminInfo>
+                        <listBibl>
+                            <bibl>P. Errani, M. Palma, P. Zanfini, I manoscritti datati delle
+                                Marche, Firenze, SISMEL – Edizioni del Galluzzo, 2019 (Manoscritti
+                                datati d’Italia, 30), p. 106, tav. 80. <note type="biblio">(Iohannes
+                                    Versoris is named here “Iohannes Vetus”!)</note>
+                            </bibl>
+                        </listBibl>
+                    </additional>
+                </msDesc>
 
                 <msDesc xml:id="Poitiers_BibliothequeFrancoisMitterrand_Ms138236">
                     <msIdentifier>
@@ -13717,6 +13922,151 @@
                                     >https://portail.biblissima.fr/ark:/43093/mdata1b73a8dd1f9c5e9a7c26a5ed5133da272fff4a48</ref>
                                 (consulté le 07/07/2026).</bibl>
                             <bibl>not in Livesey, Science in the Monastery.</bibl>
+                        </listBibl>
+                    </additional>
+                </msDesc>
+                <!-- Saint Quentin, Médiathèque Guy de Maupassant, Ms 123 issue#232 -->
+                <msDesc xml:id="SaintQuentin_BM_Ms123">
+                    <msIdentifier>
+                        <settlement>Saint-Quentin</settlement>
+                        <repository ref="#org_0072">Médiathèque Guy de Maupassant</repository>
+                        <idno>Ms 123</idno>
+                        <idno type="URI">https://arca.irht.cnrs.fr/ark:/63955/md23hx11zd1p</idno>
+                    </msIdentifier>
+                    <msContents>
+                        <summary>
+                            <ab type="explicit_attribution" cert="0">none</ab>
+                            <ab type="general_remarks">The texts are followed by table of questions
+                                and summaries (recapitulationes). </ab>
+                        </summary>
+                        <msItem xml:id="SaintQuentin_BM_Ms123_QsP">
+                            <locus from="39r" to="119vb"/>
+                            <title ref="#QsP">QsP</title>
+                        </msItem>
+                        <msItem xml:id="SaintQuentin_BM_Ms123_QdC" defective="true">
+                            <locus from="120ra"/>
+                            <title ref="#QdC">QdC</title>
+                            <note type="condition">End damaged.</note>
+                        </msItem>
+                        <msItem xml:id="SaintQuentin_BM_Ms123_QdG" defective="true">
+                            <locus to="181v"/>
+                            <title ref="#QdG">QdG</title>
+                            <note type="condition">Beginning damaged.</note>
+                        </msItem>
+                        <msItem xml:id="SaintQuentin_BM_Ms123_QsMete">
+                            <locus from="182r" to="209r"/>
+                            <title ref="#QsMete">QsMete</title>
+                        </msItem>
+                        <msItem xml:id="SaintQuentin_BM_Ms123_QdA">
+                            <locus from="210r" to="250v"/>
+                            <title ref="#QdA">QdA</title>
+                        </msItem>
+                        <msItem xml:id="SaintQuentin_BM_Ms123_QdSen">
+                            <locus from="251r" to="262v"/>
+                            <title ref="#QdSen">QdSen</title>
+                        </msItem>
+                        <msItem xml:id="SaintQuentin_BM_Ms123_QdMem">
+                            <locus from="263r" to="265v"/>
+                            <title ref="#QdMem">QdMem</title>
+                        </msItem>
+                        <msItem xml:id="SaintQuentin_BM_Ms123_QdSom">
+                            <locus from="266r" to="270r"/>
+                            <title ref="#QdSom">QdSom</title>
+                        </msItem>
+                        <msItem xml:id="SaintQuentin_BM_Ms123_QdLon" defective="true">
+                            <locus from="271r" to="271v"/>
+                            <title ref="#QdLon">QdLon</title>
+                            <note type="condition">Ends unfinished.</note>
+                        </msItem>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <handNote scope="major" scribeRef="#OlivierDeGarzpern"/>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate from="1456" to="1456">1456</origDate>
+                            <p>Date indications are particularly abundant in this manuscript. They
+                                occur not only, as is customary, in colophons at the end of
+                                individual works, but also at the conclusion of individual
+                                questions, as illustrated by the following examples: f. 51va: <q
+                                    n="51va">Et hic sequitur super eodem textu in crastino sancti
+                                    Nicolai</q> (7 December); f. 58vb: <q n="58vb">Et hoc de
+                                    questione, et per consequens de toto tertio, die sabbati ante
+                                    festum sancti Thome</q> (followed by the list of questions of
+                                Book III). <q n="58vb">Nota quod complevimus istum librum in mense
+                                    Augusti, in die inventionis sancti Stephani et Thomarici, anno
+                                    Domini 1460 et in die Martis.</q> f. 66rb: <q n="66rb">in festo
+                                    regum</q> (6 January). f. 72ra: <q n="72ra">die sancti Iuliani</q> (26 January).
+                                f. 75rb: <q n="75rb">dez lun goel an Chandeleur</q> (Breton:
+                                “Monday, feast of Candlemas”, corresponding in 1461 to 1 February).
+                                f. 76rb: <q n="76rb">in crastino nostre Domine</q> (the day after
+                                the feast of the Nativity of the Virgin, i.e. 9 September). f. 88vb:
+                                <q n="88vb">in crastino sancti Dyonisii</q> (10 October). f.
+                                119va: <q n="119va">Et hoc de questione, et per consequens de toto
+                                    libro octavo Phisicorum. Anglicus, signum. Bertinus Stourtus.
+                                    Gratianus (?) Stourtus.</q> f. 208vb: <q n="208vb">Ecce finitur
+                                    sententia totius libri Meteororum in crastino beati Bernardi
+                                    agrat haste Vive Vive saint Yves</q> (21 August). </p>
+                            <p>In 1917, the manuscript suffered damage during a bombing; ff. 1–38
+                                and 150–159 are particularly badly damaged. </p>
+                            <origPlace>Paris</origPlace>
+                            <p>The codex originated at Paris University. According to the
+                                description provided in the catalogue, the first part of the
+                                manuscript, up to the end of the QdC, was copied by
+                                    Iacobus Dervia, a Franciscan friar from
+                                Liège, at the request of Bertin Stourt, a monk
+                                of Saint-Quentin. The catalogue states that the copying of this
+                                section was completed on 13 September 1456. However, I was unable to
+                                verify this information, since the end of the QdC is severely
+                                damaged. The second part of the manuscript was copied in Paris by
+                                    <persName ref="#OlivierDeGarzpern">Olivier de
+                                    Garzpern</persName>, a Breton student, probably residing with
+                                the master Dérian de Pierre (Derianus Petri),
+                                since he records the arrival of the latter’s nephew: <q n="48r">die
+                                    qua frater Yvonis Petri venit Parisius mansurum penes avonculum
+                                    suum Derianum Petri</q>, f. 48r. </p>
+                            <p>Olivier de Garzpern left several notes in Breton throughout the
+                                manuscript: <q n="19ra">Olivier du Garzpern loyn est</q> (f. 19ra);
+                                    <q n="60vb">Olivier Garzsperne lost ques</q> (f. 60vb, damaged
+                                at the end); <q n="73va">Gant anquen creff ha travel</q> (“with
+                                great anguish and labour”), f. 73va; <q n="92va">Gant hirvuot meur
+                                    hac anquen ha penet ez voe scriffet</q> (“this was written with
+                                great lamentation, anguish, and hardship”), f. 92va; <q n="103ra"
+                                    >gant hast</q> (“in haste”), f. 103ra; <q n="104v">Olivier
+                                    Garzspern est possessor istius</q> (f. 104v); <q n="264v">Sit
+                                    finis istius libri. Deo gratia amen, amen dico vobis … Olivier
+                                    Garzpern</q> (f. 264v); <q n="136r">Olivierus Garzspern</q> (f.
+                                136r); <q n="210vb">Olivierus Garzspern mat ez a</q> (“Olivier
+                                Garzspern is doing well”), f. 210vb; <q n="213rb">Olivier du
+                                    Garzspern loyn est</q> (f. 213rb); and <q n="239vb">Olivier
+                                    Olivier, g g</q> (f. 239vb). </p>
+                            
+                            <note type="msRelationship">
+                                <p><ref target="#Paris_BibliothequeinteruniversitairedelaSorbonne_MS1236"
+                                        type="ms">Paris, Bibliothèque interuniversitaire de la
+                                        Sorbonne, MS 1236</ref>, copied under the supervision of the
+                                    master Derien Petri. </p>
+                            </note>
+                        </origin>
+                        <provenance>
+                            <p>The volume later belonged to a friar named
+                                    Anglicus, as indicated by the ownership
+                                inscription: <q n="NA">Detur pro scuto et dimidio. Pertinent Anglici
+                                    totus liber iste</q>. </p>
+                        </provenance>
+                    </history>
+                    <additional>
+                        <listBibl>
+                            <bibl>Catalogue général des manuscrits des bibliothèques publiques des
+                                départements, Paris, 1885, vol. 3, p. 251-252.</bibl>
+                            <bibl>De Raedemaeker, I, p. 174.</bibl>
+                            <bibl>Deuffic, “Une diaspora”, p. 282; idem, Copistes, p. 183.</bibl>
+                            <bibl>J.-L. Deuffic, “Miscellanées bretonnes: la page dans tous ses
+                                états”, in K. Maxwell, J. R. Simpson, and P. V. Davies (eds.),
+                                Performance and the Page (Pecia. Le livre et l'écrit, 16), Turnhout,
+                                2015, pp. 167–232, at pp. 166–174.</bibl>
                         </listBibl>
                     </additional>
                 </msDesc>

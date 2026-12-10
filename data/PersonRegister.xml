@@ -2316,6 +2316,41 @@
                   <bibl>Leitschuh, I.1, 532-533.</bibl>
                </listBibl>
             </person>
+            <person xml:id="NicolausDeWiDeLucerna">
+               <persName>
+                  <forename type="preferred">Nicolaus</forename>
+                  <nameLink type="preferred">de</nameLink>
+                  <surname type="preferred">Wi</surname>
+                  <nameLink type="preferred">de</nameLink>
+                  <surname type="preferred">Lucerna</surname>
+               </persName>
+               <persName type="sort">Wi de Lucerna, Nicolaus de</persName>
+               <note type="bio">A codex transmitting part of Versoris’s corpus of natural philosophy,
+                  preserved as Engelberg, Stiftsbibliothek Engelberg, MS 253 and copied between 1462
+                  and 1464 at the municipal school of Bern, was written and signed by a student named
+                  Ni<supplied>colaus?</supplied> de Wi, a native of Lucerne.</note>
+               <occupation role="scr" ref="#Engelberg_SE_253"/>
+            </person>
+            <person xml:id="OlivierDeGarzpern">
+               <persName>
+                  <forename type="preferred">Olivier</forename>
+                  <nameLink type="preferred">de</nameLink>
+                  <surname type="preferred">Garzpern</surname>
+               </persName>
+               <persName type="sort">Garzpern, Olivier de</persName>
+               <note type="bio">Originally from the diocese of Tréguier, Brittany, Olivier de Garzpern
+                  studied at the Faculty of Arts in Paris, obtaining his bachelor’s degree in 1451
+                  and his master’s degree in 1453. He later became a canon in Tours, as attested by
+                  a papal letter dated 1463.</note>
+               <occupation role="scr" ref="#SaintQuentin_BM_Ms123"/>
+               <listBibl>
+                  <bibl>Auctarium V, col. 425, l. 19-20; col. 509, l. 47-48.</bibl>
+                  <bibl>P. Peyron, Actes du Saint-Siège concernant les Evêchés de Quimper et de Léon
+                     des XIIIè, XIVè et XVè siècles, Quimper 1915, p. 230-233, n. 877.</bibl>
+                  <bibl>Deuffic, “Une diaspora”, 282-283.</bibl>
+                  <bibl>Deuffic, “Miscellanées bretonnes”, 168-174, esp. 173-174.</bibl>
+               </listBibl>
+            </person>
             <person xml:id="PaulusDeWarszawa">
                <persName>
                   <forename type="preferred">Paulus</forename>
