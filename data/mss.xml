@@ -3903,7 +3903,7 @@
                         </msItem>
                         <msItem xml:id="Engelberg_SE_253_QsM">
                             <locus from="195r" to="221v"/>
-                            <title ref="#QsMete">QsM</title>
+                            <title ref="#QsMeta">QsM</title>
                             <colophon n="final"><locus from="221rb"/>Et hec de questione, et per
                                 consequens de toto libro, feria quinta, proxima post Iacobi, anno
                                 Domini 1464, mane, hora octava </colophon>
