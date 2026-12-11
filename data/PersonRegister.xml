@@ -164,6 +164,27 @@
                      (accessed: 04.09.2025).</bibl>
                </listBibl>
             </person>
+            <person xml:id="AndreaRuggeben">
+               <persName>
+                  <forename type="preferred">Andrea</forename>
+                  <surname type="preferred">Rüggeben</surname>
+                  <surname type="variant">Ruggeben</surname>
+                  <surname type="variant">Rüggebeyn</surname>
+               </persName>
+               <persName type="sort">Rüggeben, Andrea</persName>
+               <note type="bio">This friar, most likely a Dominican, copied Versoris’s commentary on
+                  Peter of Spain, transmitted in the manuscript Firenze, Biblioteca Nazionale
+                  Centrale, Conv. Soppr. J IX 9. The date of the copy is not specified in the
+                  colophons signed by Andrea Rüggeben. However, since other parts of the text were
+                  copied by a friar named Georgius Vitrificis in 1458–1459, a close dating seems
+                  reasonable. The colophon on f. 240ra states that the text was copied <q
+                     n="240ra">apud civitatem Brekeliensis</q>, which does not provide a clear
+                  indication of the place. However, another colophon, signed by Georgius Vitrificis,
+                  mentions Bremen as the place of copying. This may suggest a connection between
+                  Brekeliensis and Bremen, although the identification remains uncertain.</note>
+               <affiliation type="religiousOrder" subtype="OP" cert="medium">Dominican</affiliation>
+               <occupation role="scr" ref="#Firenze_BNCF_ConvSopprJIX9"/>
+            </person>
             <person xml:id="AndreasDeParadiso">
                <persName>
                   <forename type="preferred">Andreas</forename>
@@ -1067,6 +1088,18 @@
                   <bibl>Erler, Matrikel, I, p. 317; II, p. 269.</bibl>
                   <bibl>Fernandez Walker, “A 15th-Century Handbook,” p. 185–186.</bibl>
                </listBibl>
+            </person>
+            <person xml:id="GeorgiusVitrificis">
+               <persName>
+                  <forename type="preferred">Georgius</forename>
+                  <surname type="preferred">Vitrificis</surname>
+               </persName>
+               <persName type="sort">Vitrificis, Georgius</persName>
+               <note type="bio">This friar, most likely a Dominican, copied Versoris’s commentary on
+                  Peter of Spain, transmitted in the manuscript Firenze, Biblioteca Nazionale
+                  Centrale, Conv. Soppr. J IX 9 in Bremen between 1458 and 1459.</note>
+               <affiliation type="religiousOrder" subtype="OP" cert="medium">Dominican</affiliation>
+               <occupation role="scr" ref="#Firenze_BNCF_ConvSopprJIX9"/>
             </person>
 
             <person xml:id="GerardusArnhem">

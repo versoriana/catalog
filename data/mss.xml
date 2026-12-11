@@ -4065,6 +4065,100 @@
                         </listBibl>
                     </additional>
                 </msDesc>
+                <!-- Firenze, Biblioteca Nazionale Centrale, Conv. Soppr. J IX 9* issue#222 -->
+                <msDesc xml:id="Firenze_BNCF_ConvSopprJIX9">
+                    <msIdentifier>
+                        <settlement>Firenze</settlement>
+                        <repository ref="#org_0024">Biblioteca Nazionale Centrale</repository>
+                        <idno>Conv. Soppr. J IX 9</idno>
+                    </msIdentifier>
+                    <msContents>
+                        <summary>
+                            <ab type="explicit_attribution" cert="0">none</ab>
+                        </summary>
+                        <msItem xml:id="Firenze_BNCF_ConvSopprJIX9_CsPH">
+                            <locus from="1ra" to="242vb"/>
+                            <title ref="#CsPH">CsPH</title>
+                            <colophon n="book I"><locus from="46vb"/>Et hec de primo tractatu
+                                Summularum magistri Petri Hispani, ordinis fratrum predicatorum, per
+                                manus fratris Georgii Vitrificis, etc. Et sic est finis primi
+                                tractatus, in quo sunt quadraginta quinque lectiones, et fuit
+                                finitus in die Nicolaii episcopi, anno Domini M° CCCC°LVIII°
+                            </colophon>
+                            <colophon n="book II"><locus from="71vb"/>Et sic est finis secundi
+                                tractatus, in quo sunt XXI lectiones, et fuit finitus feria tertia
+                                ante festum purificationis, anno LIX </colophon>
+                            <colophon n="book III"><locus from="123rb"/>Et sic est finis huius
+                                tertii tractatus magistri Petri Hispani, ordinis fratrum
+                                predicatorum, in quo continentur 47 lectiones, et fuit finitus in
+                                feria tertia Pasche, anno Domini M° CCCC°LXVI° </colophon>
+                            <colophon><locus from="143vb"/>Et hec de sillogismis, finitus dominica
+                                prima post octavam Epiphanie, anno LIX </colophon>
+                            <colophon n="book IV"><locus from="144vb"/>Et sic est finis huius quarti
+                                tractatus, magistri Petri Hispani, ordinis predicatorum, in quo
+                                continentur decem et septem lectiones, per manum fratris Georgii
+                                Vitrificis, et est finitus in Brema, in die Antonii, anno LIX
+                            </colophon>
+                            <colophon><locus from="203rb"/>Expliciunt fallacie magistri Petri
+                                Hispani ordinis fratrum predicatorum Cordubensis civitatis, per
+                                manus fratris Andree Ruggeben, etc. </colophon>
+                            <colophon><locus from="214vb"/>Et hec de restrictionibus dicta
+                                sufficiant, per manus fratris Andree Rüggeben </colophon>
+                            <colophon><locus from="240ra"/>Et hec de distribuctionibus magistri
+                                Petri Hispani, ordinis fratrum Predicatorum, per manus fratris
+                                Andree Rüggebeyn [del.: apud civitatem Brekeliensis(?)] </colophon>
+                        </msItem>
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <handNote scope="major" scribeRef="#GeorgiusVitrificis"/>
+                            <handNote scope="major" scribeRef="#AndreaRuggeben"/>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate from="1458" to="1466">All the colophons except that of book
+                                V, which points to 1466, indicate the years 1458–1459. </origDate>
+                            <origPlace>Bremen</origPlace>
+                            <p>The manuscript, of Dominican origin, was copied in Bremen by several
+                                scribes, two of whom signed most of the colophons, namely <persName
+                                    ref="#GeorgiusVitrificis">Georgius Vitrificis</persName> and
+                                    <persName ref="#AndreaRuggeben">Andrea Rüggeben</persName>: f.
+                                46vb; f. 71vb (the handwriting is that of Georgius Vitrificis); f.
+                                123rb (different handwriting); f. 143vb (the handwriting is that of
+                                Georgius Vitrificis); f. 144vb; f. 203rb; f. 214vb; f. 240ra. </p>
+                        </origin>
+                        <provenance>
+                            <p>At least from 1475 onwards, the codex belonged to the library of the
+                                Dominican convent of San Marco, as stated in an almost completely
+                                illegible marginal note on f. 1r: <q n="1r">Iste liber est conventus
+                                    sancti Marci de Florentia ordinis predicatorum … Clementis de Ro
+                                    (?) … frater dicti conventus ipso vivente anno Domini 1475, die
+                                    septima Iunii</q>. </p>
+                        </provenance>
+                    </history>
+                    <additional>
+                        <adminInfo>
+                            <recordHist>
+                                <source cert="high" resp="#">
+                                    <p>Ms directly examined</p>
+                                </source>
+                            </recordHist>
+                        </adminInfo>
+                        <listBibl>
+                            <bibl>Index manuscriptorum bibliothecae FF. Ordinis praedicatorum
+                                Florentiae ad S. Marcum, in B. L. Ullmann, P. A. Stadter, The Public
+                                Library of Renaissance Florence. Niccolò Niccoli, Cosimo de’ Medici
+                                and the Library of San Marco, Padova, 1972, p. 120.</bibl>
+                            <bibl>Merinhos, Bibliotheca manuscripta Petri Hispani, 109–110.</bibl>
+                            <bibl>Curiously, this codex is not mentioned in the catalogue of dated
+                                manuscripts of the Biblioteca Nazionale Centrale di Firenze: I
+                                manoscritti datati del fondo Conventi Soppressi della Biblioteca
+                                Nazionale Centrale di Firenze, Firenze, Sismel – Edizioni del
+                                Galluzzo, 2002.</bibl>
+                        </listBibl>
+                    </additional>
+                </msDesc>
 
                 <!-- Frankfurt am Main, UB Johann Christian Senckenberg, Praed. 56 issue#179 -->
                 <msDesc xml:id="Frankfurt_UB_Praed56">
