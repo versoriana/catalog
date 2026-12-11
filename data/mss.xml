@@ -3994,6 +3994,77 @@
                         </listBibl>
                     </additional>
                 </msDesc>
+                <!-- Firenze, Biblioteca Laurenziana, S. Marco 66* issue#221 -->
+                <msDesc xml:id="Firenze_BML_SMarco66">
+                    <msIdentifier>
+                        <settlement>Firenze</settlement>
+                        <repository ref="#org_0023">Biblioteca Laurenziana</repository>
+                        <idno>S. Marco 66</idno>
+                    </msIdentifier>
+                    <msContents>
+                        <summary>
+                            <ab type="explicit_attribution" cert="1">The text is ascribed to
+                                Iohannes Versoris both in the initium (f. 1r) and in the ex-dono inscription (f.
+                                IIIv). </ab>
+                            <ab type="general_remarks">Table of the questions at ff. 119vb–120rb. </ab>
+                        </summary>
+                        <msItem xml:id="Firenze_BML_SMarco66_QsP">
+                            <locus from="1r" to="119r"/>
+                            <title ref="#QsP">QsP</title>
+                            <incipit><locus from="1r"/>Incipit liber per modum questionum Magistri
+                                Iohannis Versoris super librum Phisicorum Aristotilis</incipit>
+                        </msItem>
+                        <msItem xml:id="Firenze_BML_SMarco66_ToC">
+                            <locus from="119vb" to="120rb"/>
+                            <note type="content">Table of the questions</note>
+                        </msItem>
+                    </msContents>
+                    <history>
+                        <origin>
+                            <origDate from="1460" to="1464">The manuscript was likely produced in
+                                1464 or shortly before. </origDate>
+                            <p>The codex is a sumptuous product of professional scribes and
+                                illuminators: it is written on parchment and features a calligraphic
+                                script, a colorful illumination at the beginning of the text
+                                (depicting a master holding a book), and decorated initials at the
+                                beginning of each book. The Dominican circulation of the codex is
+                                confirmed by marginal notes referring to parallel passages in Thomas
+                                Aquinas (for instance, f. 5rb, marg. dex.: <q n="5rb">Pro hac
+                                    solutione vide pulchram distinctionem beati Thome in orohemio
+                                    Metaphysice, quinto capitulo</q>; f. 29rb, marg. dex.: <q
+                                    n="29rb">De hac materia vide copiosissime beatum Thomam, sexto
+                                    Metaphysice, capitulo penultimo</q>). </p>
+                        </origin>
+                        <provenance>
+                            <p>The manuscript belonged to the library of the dominican convent of San
+                                Marco, to which it was donated by Piero di Cosimo de’
+                                    Medici in 1464, as stated on the verso of the
+                                parchment guard-leaf (f. IIIv): <q n="IIIv">Iste liber est conventus
+                                    sancti Marci de Florentia ordinis fratrum predicatorum habitus
+                                    domo magnifici viri Petri Cosmi Iohannis de Medicis, civis
+                                    clarissimi florentini, in anno Domini Mcccclxiiij°. Magister
+                                    Iohannes [add. a. m. sup. lin.: presbiter de ordine mayorum]
+                                    Versorius super libros Phisicorum Aristotelis</q>. </p>
+                        </provenance>
+                    </history>
+                    <additional>
+                        <adminInfo>
+                            <recordHist>
+                                <source cert="high" resp="#">
+                                    <p>Ms directly examined</p>
+                                </source>
+                            </recordHist>
+                        </adminInfo>
+                        <listBibl>
+                            <bibl>A. D’Ancona, La miniatura fiorentina (secoli XI-XVI), Firenze
+                                1914, 2 vols., vol. 2, p. 304, n. 598.</bibl>
+                            <bibl>Kristeller, Iter I, p. 76.</bibl>
+                            <bibl>Ullman-Stadter, p. 193, n. 608.</bibl>
+                            <bibl>Catalogo di manoscritti filosofici nelle biblioteche italiane, vol.
+                                2, Firenze 1981, p. 23–24.</bibl>
+                        </listBibl>
+                    </additional>
+                </msDesc>
 
                 <!-- Frankfurt am Main, UB Johann Christian Senckenberg, Praed. 56 issue#179 -->
                 <msDesc xml:id="Frankfurt_UB_Praed56">
