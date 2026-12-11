@@ -182,7 +182,7 @@
                   indication of the place. However, another colophon, signed by Georgius Vitrificis,
                   mentions Bremen as the place of copying. This may suggest a connection between
                   Brekeliensis and Bremen, although the identification remains uncertain.</note>
-               <affiliation type="religiousOrder" subtype="OP" cert="medium">Dominican</affiliation>
+               <affiliation type="religiousOrder" subtype="OP">Dominican</affiliation>
                <occupation role="scr" ref="#Firenze_BNCF_ConvSopprJIX9"/>
             </person>
             <person xml:id="AndreasDeParadiso">
@@ -1098,7 +1098,7 @@
                <note type="bio">This friar, most likely a Dominican, copied Versoris’s commentary on
                   Peter of Spain, transmitted in the manuscript Firenze, Biblioteca Nazionale
                   Centrale, Conv. Soppr. J IX 9 in Bremen between 1458 and 1459.</note>
-               <affiliation type="religiousOrder" subtype="OP" cert="medium">Dominican</affiliation>
+               <affiliation type="religiousOrder" subtype="OP">Dominican</affiliation>
                <occupation role="scr" ref="#Firenze_BNCF_ConvSopprJIX9"/>
             </person>
 
