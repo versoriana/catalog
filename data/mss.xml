@@ -2375,6 +2375,94 @@
                         </listBibl>
                     </additional>
                 </msDesc>
+                <!-- Beaune, Bibliothèque Municipale Gaspard Monge, 49 (48)* issue#223 -->
+                <msDesc xml:id="Beaune_BM_4948">
+                    <msIdentifier>
+                        <settlement>Beaune</settlement>
+                        <repository ref="#org_0011">Bibliothèque Municipale Gaspard Monge</repository>
+                        <idno>49 (48)</idno>
+                    </msIdentifier>
+                    <msContents>
+                        <summary>
+                            <ab type="explicit_attribution" cert="1">The text is ascribed to Versoris
+                                in the final colophon: <q n="NA">Et hec de restrictione dicta sufficiant, et de toto
+                                    libro Summularum magistri Petri Hispani editarum a magistro Iohanne
+                                    Versoris</q>  </ab>
+                        </summary>
+                        <msItem xml:id="Beaune_BM_4948_QsPH">
+                            <locus from="1r" to="185v"/>
+                            <title ref="#CsPH">QsPH</title>                            
+                            <note type="condition">The text extends up to the treatise De
+                                restrictionibus (beginning at f. 178v), the fifth of six treatises
+                                in Book VII of Versoris’s commentary. The sixth treatise, De
+                                distributivis, is missing, which explains the different explicit
+                                found in this manuscript compared to other witnesses: <q n="258vb"
+                                    >Ad quintum dicitur quod restrictio non dicitur transitiva eo
+                                    quod transeat in alterum, sed dicitur transitiva quia fit
+                                    ratione verbi transitivi</q> (f. 258vb), a passage corresponding
+                                to the equivalent section in Versoris’s text. Interestingly, the
+                                scribe includes a closing formula, stating the impression that the
+                                text is complete. </note>
+                        </msItem>
+                    </msContents>
+                    <history>
+                        <origin>
+                            <origDate from="1442" to="1452"/>
+                            <origPlace cert="medium">Paris</origPlace>
+                            <p>No textual element explicitly indicates the date or origin of the
+                                codex. However, the initials of the books, framed by squared
+                                incipits, are typical of Parisian manuscripts and appear in other
+                                copies of Versoris’s texts produced in Paris. The watermarks suggest
+                                a possible Parisian origin around 1447. Throughout the codex, there
+                                is <watermark>an ancre watermark similar to Briquet 378 (Troyes,
+                                    1447) and Piccard VI II 590 (Utrecht, 1447)</watermark>, as well
+                                as <watermark>a unicorn watermark closely resembling Briquet 10009
+                                    (Paris, 1441–1447)</watermark>. The Parisian origin is
+                                corroborated by the identity of one of the manuscripts’ owners, Jean
+                                Bassier. </p>
+                            <p>The manuscript was copied by several hands. Up to f. 75, the writing
+                                is hasty and very compact. From f. 76 onwards, a more calligraphic
+                                and spaced script appears. This hand continues until fol. 83, then
+                                resumes at f. 110–133, and again from f. 139 to the end. This same
+                                hand added a note after the colophon: <q n="NA">Scripte per manus
+                                    Versoris</q>. This statement appears twice, the second time
+                                written in different ink. Both mentions have been erased, probably
+                                by later owners of the manuscript, making it impossible to read the
+                                copyist’s first name. Anyway, the watermarks’s dating and origin are
+                                consistent with the hypothesis that the manuscript was copied by
+                                Versoris himself. </p>
+                            <note type="msRelationship">
+                                <p><ref target="#Basel_UB_FVI76" type="ms">Basel, UB, F VI 76</ref>,
+                                    which also ends at the treatise De restrictionibus. </p>
+                            </note>
+                        </origin>
+                        <provenance>
+                            <p>On f. 185v, there are three ownership inscriptions. Although the
+                                owners’ name has been erased in each, it can be reconstructed from
+                                the remaining traces and the following leaf, where it reappears as:
+                                    <q n="NA">Iste liber pertinet Rolando Tasquier</q>. On fol.
+                                187v, there are two more ownership notes: <q n="187v">Iste liber
+                                    pertinet magistro Iohanni Baserii</q>. In the second instance,
+                                the surname is spelled <q n="187v">Basserii</q>. Having studied in
+                                Paris, Jean Bassier later served as chaplain at the Hôtel-Dieu of
+                                Beaune, which accounts for the presence of the codex in this town. </p>
+                        </provenance>
+                    </history>
+                    <additional>
+                        <adminInfo>
+                            <recordHist>
+                                <source cert="high" resp="#">
+                                    <p>Ms directly examined</p>
+                                </source>
+                            </recordHist>
+                        </adminInfo>
+                        <listBibl>
+                            <bibl>Catalogue général des manuscrits des bibliothèques publiques de
+                                France. Départements, vol. VI, Paris 1887, p. 266.</bibl>
+                            <bibl>Meirinhos, Bibliotheca manuscripta Petri Hispani, 37.</bibl>
+                        </listBibl>
+                    </additional>
+                </msDesc>
 
                 <!-- Bergamo, Biblioteca Civica Angelo Mai, MA 92 (olim Delta 3, 1) issue#187 -->
                 <msDesc xml:id="Bergamo_BCAM_MA92">
