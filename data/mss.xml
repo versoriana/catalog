@@ -6644,7 +6644,7 @@
                         </msItem>
                         <msItem xml:id="Krakow_BibliotekaJagiellonska_cod2024_QsM">
                             <locus from="340r" to="398r"/>
-                            <title ref="#QsMeta">QsM</title>
+                            <title ref="#QsMete">QsM</title>
                         </msItem>
                         <msItem xml:id="Krakow_BibliotekaJagiellonska_cod2024_QsA_Ruczel">
                             <locus from="400r" to="439r"/>
