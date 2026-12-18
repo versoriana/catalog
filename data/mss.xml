@@ -3998,7 +3998,7 @@
                         </msItem>
                         <msItem xml:id="Engelberg_SE_253_QsM">
                             <locus from="195r" to="221v"/>
-                            <title ref="#QsMeta">QsM</title>
+                            <title ref="#QsMete">QsM</title>
                             <colophon n="final"><locus from="221rb"/>Et hec de questione, et per
                                 consequens de toto libro, feria quinta, proxima post Iacobi, anno
                                 Domini 1464, mane, hora octava </colophon>
@@ -5366,6 +5366,92 @@
                             <bibl>P. Höhler, Die Handschriften der Badischen Landesbibliothek in
                                 Karlsruhe: Die Handschriften von St. Blasien, Wiesbaden, 1991, p.
                                 39–40. </bibl>
+                        </listBibl>
+                    </additional>
+                </msDesc>
+                <!-- Klagenfurt, Universitätsbibliothek Klagenfurt, Pap.-Hs. 74* issue#225 -->
+                <msDesc xml:id="Klagenfurt_UB_PapHs74">
+                    <msIdentifier>
+                        <settlement>Klagenfurt</settlement>
+                        <repository ref="#org_0035">Universitätsbibliothek Klagenfurt</repository>
+                        <idno>Pap.-Hs. 74</idno>
+                        <idno type="URI">https://permalink.obvsg.at/UKL/AC04835336</idno>
+                    </msIdentifier>
+                    <msContents>
+                        <summary>
+                            <ab type="explicit_attribution" subtype="spuria" cert="0">In his
+                                inventory of medieval Latin commentators on Aristotle, Charles Lohr
+                                mentions this manuscript as containing Johannes Versoris’s
+                                commentaries on natural philosophy, namely the QdG, the QsMete, the
+                                QdA, and the QsPN (vol. 1, 344–348). Lohr does not specify the
+                                foliation of these works, which he presents, respectively, as items
+                                3, 4, 5, and 6–9 of the Klagenfurt manuscript. He presents the QdG,
+                                the QsMete, and the QdA as edited (“ed.”) by Nicolas Stoycin. The
+                                meaning of this expression is not entirely clear, but we may suppose
+                                that Lohr considered the questions in the Klagenfurt manuscript to
+                                have served as the basis for lectures by Nicolas Stoycin (Lohr, vol.
+                                2, p. 39; see above for the description of MSS <ref
+                                    target="#Schlagl_Pramonstratenserstift_Cpl169" type="ms">Schlägl,
+                                    Prämonstratenserstift 169</ref> and <ref
+                                    target="#Schlagl_Pramonstratenserstift_Cpl170" type="ms"
+                                >170</ref>). </ab>
+                            <ab type="general_remarks">Direct inspection of the Klagenfurt
+                                manuscript reveals that it transmits only one work, namely an
+                                anonymous set of questions on the Physics, extending from f. 1r to
+                                f. 217r. The Klagenfurt copy does not mention the master Nicolas
+                                Stoycin. </ab>
+                            <ab type="general_remarks">The questions on the Physics in the
+                                Klagenfurt manuscript are much longer than Versoris’s. The list of
+                                questions, also presented in the form of a table of contents at ff.
+                                217v–218r, does not correspond to Versoris’s. The passages from the
+                                two texts that I collated are different. Moreover, the questions on
+                                the Physics in the Klagenfurt manuscript seem to rely more heavily
+                                on Buridan, who is quoted several times (for instance, at ff. 34v,
+                                38r, 39r, 41v, 43v, and 44r), than on the authority of the via
+                                antiqua or on Versoris himself. For these reasons, I do not think
+                                that this commentary should either be ascribed to Versoris or be
+                                regarded as based on Versoris’s commentary. </ab>
+                            <ab type="general_remarks">To sum up the divergences from Lohr’s
+                                indications revealed by direct inspection of the manuscript: <list>
+                                    <item>Lohr mentions seven items in the Klagenfurt manuscript,
+                                        but it contains only one, namely a set of questions on the
+                                        Physics.</item>
+                                    <item>Lohr ascribes these commentaries to Johannes Versoris,
+                                        but the text differs substantially from Versoris’s
+                                        commentary.</item>
+                                    <item>According to Lohr, the text was “edited” by Nicolas
+                                        Stoycin, whereas no mention of this master can be found in
+                                        the Klagenfurt copy.</item>
+                                </list>
+                            </ab>
+                            <ab type="general_remarks">For these reasons, I think it possible that
+                                Charles Lohr was describing a different manuscript. The codex <ref
+                                    target="#Schlagl_Pramonstratenserstift_Cpl169" type="ms">Schlägl,
+                                    Prämonstratenserstift 169</ref> seems a good candidate, as it
+                                contains the commentaries on natural philosophy by Versoris
+                                mentioned by Lohr and resulted from the lectures of the master
+                                Nicolas de Stoyczin. However, Lohr lists this manuscript as a
+                                separate one, which makes the hypothesis of a substitution difficult
+                                to sustain. </ab>
+                        </summary>
+                        <msItem xml:id="Klagenfurt_UB_PapHs74_Anon">
+                            <locus from="1r" to="217r"/>
+                            <author>Anonymus</author>
+                            <title ref="#nonVersoris">Questions on the Physics</title>
+                        </msItem>
+                    </msContents>
+                    <additional>
+                        <adminInfo>
+                            <recordHist>
+                                <source cert="high" resp="#">
+                                    <p>Ms directly examined</p>
+                                </source>
+                            </recordHist>
+                        </adminInfo>
+                        <listBibl>
+                            <bibl>H. Menhardt, Handschriftenverzeichnis der Kärntner Bibliotheken,
+                                Band 1. Klagenfurt, Maria Saal, Friesach, Wien 1927, p. 127.</bibl>
+                            <bibl>Lohr, vol. 1, p. 344-348.</bibl>
                         </listBibl>
                     </additional>
                 </msDesc>
