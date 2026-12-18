@@ -3588,7 +3588,7 @@
                                 QPN contains a <watermark>watermark similar to Piccard Lilie I
                                     683–686 (Frankfurt a.M., Aachen, Cologne, Bruges,
                                     1478–1481)</watermark>. Their origin therefore seems to differ
-                                from that of the parts containing the QsM and the QsP. </p>
+                                from that of the parts containing the QsMeta and the QsP. </p>
                         </origin>
                         <provenance>
                             <p>The manuscript belonged to the <orgName>convent of the Dominicans
@@ -3996,9 +3996,9 @@
                                 feria octava, proxima post medium iennai, vespere, hora quinta, anno
                                 Domini 1464 </colophon>
                         </msItem>
-                        <msItem xml:id="Engelberg_SE_253_QsM">
+                        <msItem xml:id="Engelberg_SE_253_QsMete">
                             <locus from="195r" to="221v"/>
-                            <title ref="#QsMete">QsM</title>
+                            <title ref="#QsMete">QsMete</title>
                             <colophon n="final"><locus from="221rb"/>Et hec de questione, et per
                                 consequens de toto libro, feria quinta, proxima post Iacobi, anno
                                 Domini 1464, mane, hora octava </colophon>
@@ -4024,7 +4024,7 @@
                                 colophons: QsP, Book I, f. 21ra; QsP, Book II, f. 38rb; QsP, Book V,
                                 f. 83r; QsP, Book VI, f. 95rb; QsP, Book VII, f. 104ra; QsP, final
                                 colophon, f. 122vb; QdC, colophon of the summary of Book II, f.
-                                161rb; QdC, final colophon, f. 165vb; QdG, Book I, f. 183va; QsM,
+                                161rb; QdC, final colophon, f. 165vb; QdG, Book I, f. 183va; QsMete,
                                 final colophon, f. 221rb. </origDate>
                             <origPlace>Bern</origPlace>
                             <p>The texts were all written at a school in Bern by a student who
@@ -6728,9 +6728,9 @@
                                 corruptione sub anno Domini 1478, in die Mathie ante reminiscere,
                                 feria quarta, etc. </colophon>
                         </msItem>
-                        <msItem xml:id="Krakow_BibliotekaJagiellonska_cod2024_QsM">
+                        <msItem xml:id="Krakow_BibliotekaJagiellonska_cod2024_QsMete">
                             <locus from="340r" to="398r"/>
-                            <title ref="#QsMete">QsM</title>
+                            <title ref="#QsMete">QsMete</title>
                         </msItem>
                         <msItem xml:id="Krakow_BibliotekaJagiellonska_cod2024_QsA_Ruczel">
                             <locus from="400r" to="439r"/>
@@ -11399,7 +11399,7 @@
                                     ordinem librorum tres libri Metheororum qui iam hic sequuntur,
                                     immediate deberent precedere tres libros De anima et immediate
                                     sequi duos libros De generatione et corruptione</q>, f. 193rb;
-                                and again, at the end of the QsM: <q n="223v">Item notatur quod post
+                                and again, at the end of the QsMete: <q n="223v">Item notatur quod post
                                     istos tres libros sic completos bono ordine et congruo debent
                                     sequi tres libri De anima, et isti immediate sequuntur duos
                                     libros De generatione et corruptione, licet in compositione
@@ -14598,6 +14598,125 @@
                             <bibl>Rothschild, “Johannes Versoris, Les deux portraits d’un maître
                                 latin”, p. 310. </bibl>
                             <bibl>Not in Lohr, Aristotelica Hispanica.</bibl>
+                        </listBibl>
+                    </additional>
+                </msDesc>
+                <!-- Schlägl, Prämonstratenserstift, Cpl. 169* issue#227 -->
+                <msDesc xml:id="Schlagl_Pramonstratenserstift_Cpl169">
+                    <msIdentifier>
+                        <settlement>Schlägl</settlement>
+                        <repository ref="#org_0075">Prämonstratenserstift</repository>
+                        <idno>Cpl. 169</idno>
+                    </msIdentifier>
+                    <msContents>
+                        <summary>
+                            <ab type="explicit_attribution" cert="0">none</ab>
+                        </summary>
+                        <msItem xml:id="Schlagl_Pramonstratenserstift_Cpl169_QsP">
+                            <locus from="1r" to="115v"/>
+                            <title ref="#QsP">QsP</title>
+                        </msItem>
+                        <msItem xml:id="Schlagl_Pramonstratenserstift_Cpl169_QdC">
+                            <locus from="117r" to="156v"/>
+                            <title ref="#QdC">QdC</title>
+                        </msItem>
+                        <msItem xml:id="Schlagl_Pramonstratenserstift_Cpl169_QdG">
+                            <locus from="157r" to="181v"/>
+                            <title ref="#QdG">QdG</title>
+                        </msItem>
+                        <msItem xml:id="Schlagl_Pramonstratenserstift_Cpl169_QdA">
+                            <locus from="182r" to="235r"/>
+                            <title ref="#QdA">QdA</title>
+                        </msItem>
+                        <msItem xml:id="Schlagl_Pramonstratenserstift_Cpl169_QsMete">
+                            <locus from="236v" to="259r"/>
+                            <title ref="#QsMete">QsMete</title>
+                        </msItem>
+                        <msItem xml:id="Schlagl_Pramonstratenserstift_Cpl169_QdSen">
+                            <locus from="259v" to="271v"/>
+                            <title ref="#QdSen">QdSen</title>
+                        </msItem>
+                        <msItem xml:id="Schlagl_Pramonstratenserstift_Cpl169_QdMem">
+                            <locus from="272r" to="275r"/>
+                            <title ref="#QdMem">QdMem</title>
+                        </msItem>
+                        <msItem xml:id="Schlagl_Pramonstratenserstift_Cpl169_QdSom">
+                            <locus from="275r" to="279v"/>
+                            <title ref="#QdSom">QdSom</title>
+                        </msItem>
+                        <msItem xml:id="Schlagl_Pramonstratenserstift_Cpl169_QdLon">
+                            <locus from="279v" to="281r"/>
+                            <title ref="#QdLon">QdLon</title>
+                            <colophon n="final"><locus from="281r"/>Finis huius operis, per me,
+                                Iohannem Principii mediive continuationi impositus est feria septima
+                                post paracliti spiritus sancti emissionem, anno millesimo
+                                quadrigenteno terno quinquageno. Ablatis octo, mortis cognoscitur
+                                annus ingenio clari magistri Stoyczin Nicolai. Hic uti Aristoteles,
+                                alter fuit hic Euclides olym, qui terras fama nunc sydera lustrat.
+                                Preteriti ergo pya, fac scriptorem sequi Maria, scientia vestigia
+                                tuta ut gradiatur via, celicolarum cernens gaudia thartari mereatur
+                                vitare supplicia. Amen </colophon>
+                        </msItem>
+                    </msContents>
+                    <history>
+                        <origin>
+                            <origDate from="1452" to="1453">1452–1453, as attested by numerous notes
+                                and colophons: f. 23v (<q n="23v">anno Domini 1452, feria † in die
+                                    sancti Mauritii</q>); f. 71v (<q n="71v">anno 1452, feria
+                                    secunda in festo sancti †</q>); f. 81r (<q n="81r">1452, feria
+                                    sexta in vigilia Simonis</q>); f. 92r (<q n="92r">anno 1452,
+                                    feria tertia in vigilia omnium sanctorum</q>); f. 99r (<q
+                                    n="99r">anno 1452, feria secunda in festo Leonardi</q>); f. 115v
+                                    (<q n="115v">anno 1453</q>); f. 136r (<q n="136r">sabbato in
+                                    die Subiacii, 1453</q>); f. 172r (<q n="172r">1452</q>); f.
+                                181v (<q n="181v">anno 1452, feria sexta post festum sancti
+                                    Thome</q>); f. 185v (<q n="185v">anno Domini 1452, feria quarta
+                                    in octava omnium sanctorum</q>); f. 235r (<q n="235r">anno
+                                    1452</q>); f. 248r (<q n="248r">finis huius, feria secunda, hora
+                                    quindecima, ante festum Philippi <supplied>et</supplied>
+                                    Iacobi, anno 1452 [sic pro 1453], et eodem die decolatus est
+                                    Dursmid ob pretextu spolii communitatis antique civitatis
+                                    Pragensis protoconsul dum extiterat</q>); f. 259r (<q n="259r"
+                                    >finis huius, secunda feria, in die rogationum, anno 1453</q>);
+                                f. 271v (<q n="271v">finis huius, sabbato in vigilia spiritus
+                                    sancti, hora decimanona, anno 1453</q>). </origDate>                            
+                            <p>The texts were copied by a student named Iohannes Principii, who
+                                attended the lectures of the master Nicolas de Stoyczin in Prague:
+                                final colophon, f. 281r. </p>
+                            <note type="msRelationship">
+                                <p><ref target="#Schlagl_Pramonstratenserstift_Cpl170" type="ms"
+                                        >Schlägl Prämonstratenserstift Cpl. 170</ref>, which was
+                                    copied by the same scribe in Prague and owned by <persName
+                                        ref="#IohannesDeRabenstein">Iohannes de
+                                    Rabenstein</persName>. </p>
+                            </note>
+                        </origin>
+                        <provenance>
+                            <p>The codex was then owned by <persName ref="#IohannesDeRabenstein"
+                                    >Iohannes de Rabenstein</persName> (whose name we find at f.
+                                281v) and bought, after his death, by Andreas Rieder, prior of the
+                                Convent of Schlägl from 1444 to 1481. Notes in the manuscript attest
+                                that Rabenstein took it with him to Pavia in 1464–1465 and used these
+                                commentaries to lecture on Aristotle’s works: <q n="156v"
+                                    >Io<supplied>hannis</supplied> Rab<supplied>enstein</supplied>, anno 1464,
+                                    Papie morenti destructa</q>, f. 156v; <q n="181v">Papie, LXV</q>, f. 181v; <q
+                                    n="235r">Papie legi in octava Margarethe, anno Domini 1465</q>,
+                                f. 235r. </p>
+                        </provenance>
+                    </history>
+                    <additional>
+                        <adminInfo>
+                            <recordHist>
+                                <source cert="high" resp="#">
+                                    <p>Ms directly examined</p>
+                                </source>
+                            </recordHist>
+                        </adminInfo>
+                        <listBibl>
+                            <bibl>G. Vielhaber, G. Indra, Catalogus Codicum Plagensium (Cpl.)
+                                manuscriptorum, Linz 1918, 193–194.</bibl>
+                            <bibl>F. Reischl, Beiträge zur Geschichte der Wissenschaftspflege im
+                                Stifte Schlägl, Wien 1965, 182–234, 263–271.</bibl>
                         </listBibl>
                     </additional>
                 </msDesc>
